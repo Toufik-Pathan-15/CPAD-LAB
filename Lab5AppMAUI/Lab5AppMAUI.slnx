@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="Lab5AppMAUI/Lab5AppMAUI.csproj" />
+  <Project Path="Lab5AppMAUI/Lab5AppMAUI.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>

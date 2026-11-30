@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\CPAD\\Lab5AppMAUI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{170CFBB5-3000-4AE2-879B-02BEAA3C1528}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\lab5appmaui\\lab5appmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4A1CF908-CA20-A623-E49E-A7BDBAD4A06A}|Lab5AppMAUI\\Lab5AppMAUI.csproj|solutionrelative:lab5appmaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,8 +34,7 @@
               "RelativeToolTip": "Lab5AppMAUI\\AppShell.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-26T03:33:41.116Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T03:33:41.116Z"
             },
             {
               "$type": "Document",
@@ -45,7 +44,7 @@
               "RelativeDocumentMoniker": "Lab5AppMAUI\\MainPage.xaml",
               "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\Lab5AppMAUI\\Lab5AppMAUI\\MainPage.xaml",
               "RelativeToolTip": "Lab5AppMAUI\\MainPage.xaml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAuwEYAAAAOAAAAAAAAAA==",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAuwKgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-11-26T03:29:15.884Z",
               "EditorCaption": ""
@@ -58,7 +57,7 @@
               "RelativeDocumentMoniker": "Lab5AppMAUI\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\Lab5AppMAUI\\Lab5AppMAUI\\MainPage.xaml.cs",
               "RelativeToolTip": "Lab5AppMAUI\\MainPage.xaml.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAwCgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCoAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T03:28:56.79Z",
               "EditorCaption": ""

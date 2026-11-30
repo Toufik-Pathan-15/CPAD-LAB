@@ -1,41 +1,102 @@
-﻿using System;
+﻿
+using System;
 using Microsoft.Maui.Controls;
 
 namespace Lab5AppMAUI
 {
     public partial class MainPage : ContentPage
     {
-        private int count = 0;
-
         public MainPage()
         {
             InitializeComponent();
         }
 
-        private void IncrementClicked(
-            object? sender, EventArgs e)
+        // Event handler for name input
+        private void NameChanged(
+            object sender,
+            TextChangedEventArgs e)
         {
-            count++;
-            UpdateDisplay();
+            NamePreview.Text = "Name: " + e.NewTextValue;
         }
 
-        private void DecrementClicked(
-            object? sender, EventArgs e)
+        // Event handler for notification switch
+        private void NotificationToggled(
+            object sender,
+            ToggledEventArgs e)
         {
-            count--;
-            UpdateDisplay();
+            NotificationLabel.Text =
+                "Notifications: " +
+                (e.Value ? "ON" : "OFF");
         }
 
-        private void ResetClicked(
-            object? sender, EventArgs e)
+        // Event handler for volume slider
+        private void VolumeChanged(
+            object sender,
+            ValueChangedEventArgs e)
         {
-            count = 0;
-            UpdateDisplay();
+            VolumeLabel.Text =
+                "Volume: " + Math.Round(e.NewValue) + "%";
         }
 
-        private void UpdateDisplay()
+        // Event handler for Submit button
+        private async void SubmitClicked(
+            object sender,
+            EventArgs e)
         {
-            CountLabel.Text = count.ToString();
+            if (string.IsNullOrWhiteSpace(NameEntry.Text))
+            {
+                await DisplayAlert(
+                    "Validation Error",
+                    "Please enter your name.",
+                    "OK");
+
+                return;
+            }
+
+            if (!ConfirmBox.IsChecked)
+            {
+                await DisplayAlert(
+                    "Validation Error",
+                    "Please confirm your information.",
+                    "OK");
+
+                return;
+            }
+
+            string message =
+                "Name: " + NameEntry.Text +
+                "\nFeedback: " +
+                (string.IsNullOrWhiteSpace(FeedbackEditor.Text)
+                    ? "Not provided"
+                    : FeedbackEditor.Text) +
+                "\nNotifications: " +
+                (NotificationSwitch.IsToggled
+                    ? "Enabled"
+                    : "Disabled") +
+                "\nVolume: " +
+                Math.Round(VolumeSlider.Value) + "%";
+
+            await DisplayAlert(
+                "Profile Submitted",
+                message,
+                "OK");
+        }
+
+        // Event handler for Reset button
+        private async void ResetClicked(
+            object sender,
+            EventArgs e)
+        {
+            NameEntry.Text = "";
+            FeedbackEditor.Text = "";
+            NotificationSwitch.IsToggled = false;
+            VolumeSlider.Value = 50;
+            ConfirmBox.IsChecked = false;
+
+            await DisplayAlert(
+                "Reset",
+                "All fields have been reset.",
+                "OK");
         }
     }
 }

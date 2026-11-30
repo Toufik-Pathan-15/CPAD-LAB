@@ -1,4 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
+
 <ContentPage
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -6,66 +7,162 @@
     BackgroundColor="#EAF2FF">
 
     <ScrollView>
+
         <VerticalStackLayout
-            Padding="24"
-            Spacing="16"
+            Padding="20"
+            Spacing="15"
             VerticalOptions="Center">
 
+            <!-- Application Heading -->
+
             <Label
-                Text="Interactive Counter"
-                FontSize="26"
+                Text="Profile &amp; Preferences"
+                FontSize="27"
                 FontAttributes="Bold"
                 TextColor="#153A70"
                 HorizontalOptions="Center" />
 
             <Label
-                Text=".NET MAUI Lab 5"
-                FontSize="16"
-                TextColor="#65758B"
+                Text="Cross Platform App Development - Lab 5"
+                FontSize="14"
+                TextColor="#64748B"
                 HorizontalOptions="Center" />
 
             <Border
                 BackgroundColor="White"
-                Padding="24"
-                StrokeShape="RoundRectangle 20">
+                Padding="20"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 18">
 
-                <VerticalStackLayout Spacing="16">
+                <VerticalStackLayout Spacing="12">
+
+                    <!-- Name Input -->
 
                     <Label
-                        x:Name="CountLabel"
-                        Text="0"
-                        FontSize="42"
+                        Text="Enter Name"
+                        FontSize="16"
                         FontAttributes="Bold"
-                        TextColor="#153A70"
-                        HorizontalOptions="Center" />
+                        TextColor="#153A70" />
+
+                    <Entry
+                        x:Name="NameEntry"
+                        Placeholder="Enter your name"
+                        TextChanged="NameChanged" />
+
+                    <!-- Name Preview -->
+
+                    <Label
+                        x:Name="NamePreview"
+                        Text="Name: "
+                        TextColor="#64748B" />
+
+                    <!-- Feedback Input -->
+
+                    <Label
+                        Text="Feedback"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="#153A70" />
+
+                    <Editor
+                        x:Name="FeedbackEditor"
+                        Placeholder="Enter your feedback"
+                        HeightRequest="95"
+                        AutoSize="TextChanges" />
+
+                    <!-- Notification Switch -->
+
+                    <HorizontalStackLayout
+                        Spacing="12"
+                        VerticalOptions="Center">
+
+                        <Label
+                            Text="Enable Notifications"
+                            FontSize="16"
+                            TextColor="#153A70"
+                            VerticalOptions="Center" />
+
+                        <Switch
+                            x:Name="NotificationSwitch"
+                            Toggled="NotificationToggled" />
+
+                    </HorizontalStackLayout>
+
+                    <Label
+                        x:Name="NotificationLabel"
+                        Text="Notifications: OFF"
+                        FontSize="13"
+                        TextColor="#64748B" />
+
+                    <!-- Volume Slider -->
+
+                    <Label
+                        x:Name="VolumeLabel"
+                        Text="Volume: 50%"
+                        FontSize="16"
+                        FontAttributes="Bold"
+                        TextColor="#153A70" />
+
+                    <Slider
+                        x:Name="VolumeSlider"
+                        Minimum="0"
+                        Maximum="100"
+                        Value="50"
+                        ValueChanged="VolumeChanged" />
+
+                    <!-- Confirmation Checkbox -->
+
+                    <HorizontalStackLayout
+                        Spacing="8"
+                        VerticalOptions="Center">
+
+                        <CheckBox
+                            x:Name="ConfirmBox" />
+
+                        <Label
+                            Text="I confirm the information"
+                            FontSize="15"
+                            TextColor="#153A70"
+                            VerticalOptions="Center" />
+
+                    </HorizontalStackLayout>
+
+                    <!-- Action Buttons -->
 
                     <Grid
                         ColumnDefinitions="*,*"
-                        ColumnSpacing="10">
+                        ColumnSpacing="10"
+                        Margin="0,10,0,0">
 
                         <Button
                             Grid.Column="0"
-                            Text="Increment"
-                            Clicked="IncrementClicked"
+                            Text="Submit"
+                            Clicked="SubmitClicked"
                             BackgroundColor="#2563EB"
-                            TextColor="White" />
+                            TextColor="White"
+                            CornerRadius="9" />
 
                         <Button
                             Grid.Column="1"
-                            Text="Decrement"
-                            Clicked="DecrementClicked"
-                            BackgroundColor="#2563EB"
-                            TextColor="White" />
+                            Text="Reset"
+                            Clicked="ResetClicked"
+                            BackgroundColor="#475569"
+                            TextColor="White"
+                            CornerRadius="9" />
+
                     </Grid>
 
-                    <Button
-                        Text="Reset"
-                        Clicked="ResetClicked"
-                        BackgroundColor="#475569"
-                        TextColor="White" />
-
                 </VerticalStackLayout>
+
             </Border>
+
+            <Label
+                Text="Developed using .NET MAUI"
+                HorizontalOptions="Center"
+                TextColor="#64748B" />
+
         </VerticalStackLayout>
+
     </ScrollView>
+
 </ContentPage>
