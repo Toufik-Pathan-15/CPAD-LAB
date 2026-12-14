@@ -1,0 +1,184 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+    x:Class="StudentRegistrationMAUI.MainPage"
+    Title="Student Registration"
+    BackgroundColor="{DynamicResource PageBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="16">
+
+            <Label
+                Text="Student Registration"
+                Style="{StaticResource HeadingStyle}"
+                HorizontalOptions="Center" />
+
+            <Label
+                Text="Enter your details to register"
+                FontSize="14"
+                TextColor="{DynamicResource MutedTextColor}"
+                HorizontalOptions="Center" />
+
+            <Border
+                BackgroundColor="{DynamicResource CardBackground}"
+                Stroke="{DynamicResource BorderColor}"
+                StrokeThickness="1"
+                Padding="18"
+                StrokeShape="RoundRectangle 16">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Full Name"
+                           FontAttributes="Bold"
+                           TextColor="{DynamicResource TextColor}" />
+
+                    <Entry
+                        x:Name="NameEntry"
+                        Placeholder="Enter full name"
+                        Style="{StaticResource EntryStyle}" />
+
+                    <Label Text="Email Address"
+                           FontAttributes="Bold"
+                           TextColor="{DynamicResource TextColor}" />
+
+                    <Entry
+                        x:Name="EmailEntry"
+                        Placeholder="Enter email address"
+                        Keyboard="Email"
+                        Style="{StaticResource EntryStyle}" />
+
+                    <Label Text="Phone Number"
+                           FontAttributes="Bold"
+                           TextColor="{DynamicResource TextColor}" />
+
+                    <Entry
+                        x:Name="PhoneEntry"
+                        Placeholder="Enter 10-digit phone number"
+                        Keyboard="Telephone"
+                        MaxLength="10"
+                        Style="{StaticResource EntryStyle}" />
+
+                    <Label Text="Gender"
+                           FontAttributes="Bold"
+                           TextColor="{DynamicResource TextColor}" />
+
+                    <HorizontalStackLayout Spacing="20">
+                        <RadioButton
+                            x:Name="MaleRadio"
+                            Content="Male"
+                            GroupName="Gender" />
+
+                        <RadioButton
+                            x:Name="FemaleRadio"
+                            Content="Female"
+                            GroupName="Gender" />
+
+                        <RadioButton
+                            x:Name="OtherRadio"
+                            Content="Other"
+                            GroupName="Gender" />
+                    </HorizontalStackLayout>
+
+                    <Label Text="Select Course"
+                           FontAttributes="Bold"
+                           TextColor="{DynamicResource TextColor}" />
+
+                    <Picker
+                        x:Name="CoursePicker"
+                        Title="Choose your course"
+                        TextColor="{DynamicResource TextColor}">
+                        <Picker.Items>
+                            <x:String>M.Tech Computer Engineering</x:String>
+                            <x:String>M.Tech Information Technology</x:String>
+                            <x:String>M.Tech Artificial Intelligence</x:String>
+                            <x:String>M.Tech Data Science</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <HorizontalStackLayout Spacing="10">
+                        <CheckBox x:Name="TermsCheckbox" />
+                        <Label
+                            Text="I agree to the terms and conditions"
+                            VerticalOptions="Center"
+                            TextColor="{DynamicResource TextColor}" />
+                    </HorizontalStackLayout>
+
+                    <Button
+                        x:Name="RegisterButton"
+                        Text="Register Student"
+                        Style="{StaticResource PrimaryButtonStyle}"
+                        Clicked="OnRegisterClicked" />
+
+                    <Button
+                        Text="Reset Form"
+                        Style="{StaticResource SecondaryButtonStyle}"
+                        Clicked="OnResetClicked" />
+
+                    <ActivityIndicator
+                        x:Name="LoadingIndicator"
+                        IsRunning="False"
+                        IsVisible="False"
+                        Color="{DynamicResource PrimaryColor}" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- CommunityToolkit Expander -->
+            <Border
+                BackgroundColor="{DynamicResource CardBackground}"
+                Stroke="{DynamicResource BorderColor}"
+                StrokeThickness="1"
+                Padding="12"
+                StrokeShape="RoundRectangle 12">
+
+                <toolkit:Expander>
+                    <toolkit:Expander.Header>
+                        <Label
+                            Text="Registration Instructions  ▼"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            TextColor="{DynamicResource PrimaryColor}"
+                            Padding="8" />
+                    </toolkit:Expander.Header>
+
+                    <VerticalStackLayout Padding="8" Spacing="6">
+                        <Label Text="1. Enter your correct personal details." />
+                        <Label Text="2. Provide a valid email and phone number." />
+                        <Label Text="3. Select your course and gender." />
+                        <Label Text="4. Accept the terms and click Register." />
+                    </VerticalStackLayout>
+                </toolkit:Expander>
+            </Border>
+
+            <!-- Registration result -->
+            <Border
+                BackgroundColor="{DynamicResource SecondaryColor}"
+                Padding="14"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 12">
+
+                <VerticalStackLayout Spacing="6">
+                    <Label
+                        Text="Registration Result"
+                        FontAttributes="Bold"
+                        FontSize="17"
+                        TextColor="{DynamicResource PrimaryColor}" />
+
+                    <Label
+                        x:Name="ResultLabel"
+                        Text="No student registered yet."
+                        TextColor="{DynamicResource TextColor}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button
+                Text="View Profile Page"
+                Style="{StaticResource PrimaryButtonStyle}"
+                Clicked="OnProfileClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

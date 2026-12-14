@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\studentregistrationmaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\studentregistrationmaui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|c:\\users\\lenovo\\desktop\\cpad\\studentregistrationmaui\\studentregistrationmaui\\platforms\\android\\androidmanifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}",
+      "RelativeMoniker": "D:0:0:{CCAF15E2-5E59-EF78-5ACF-3B4E35066DA9}|StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj|solutionrelative:studentregistrationmaui\\platforms\\android\\androidmanifest.xml||{6B79B2C4-8503-4A04-8248-ADCEF2B49CB1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.118\\tools\\Xamarin.Android.Aapt2.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentRegistrationMAUI.csproj",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj",
+              "RelativeToolTip": "StudentRegistrationMAUI\\StudentRegistrationMAUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-03T07:14:46.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "StudentRegistrationMAUI\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-03T04:33:32.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "StudentRegistrationMAUI\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T04:19:23.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\ProfilePage.xaml",
+              "RelativeToolTip": "StudentRegistrationMAUI\\ProfilePage.xaml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T04:18:58.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\App.xaml.cs",
+              "RelativeToolTip": "StudentRegistrationMAUI\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T04:16:55.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\App.xaml",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\App.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\App.xaml",
+              "RelativeToolTip": "StudentRegistrationMAUI\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T04:16:44.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MainPage.xaml.cs",
+              "RelativeToolTip": "StudentRegistrationMAUI\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T04:04:06.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MainPage.xaml",
+              "RelativeToolTip": "StudentRegistrationMAUI\\MainPage.xaml",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAwwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T04:03:50.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "StudentRegistrationMAUI\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\CPAD\\StudentRegistrationMAUI\\StudentRegistrationMAUI\\MauiProgram.cs",
+              "RelativeToolTip": "StudentRegistrationMAUI\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T04:03:35.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Xamarin.Android.Aapt2.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.118\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.118\\tools\\Xamarin.Android.Aapt2.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.118\\tools\\Xamarin.Android.Aapt2.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.118\\tools\\Xamarin.Android.Aapt2.targets",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAqwNcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-12-03T04:28:29.393Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

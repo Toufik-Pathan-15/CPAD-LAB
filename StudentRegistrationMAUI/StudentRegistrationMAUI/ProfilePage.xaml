@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="StudentRegistrationMAUI.ProfilePage"
+    Title="Student Profile"
+    BackgroundColor="{DynamicResource PageBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="22" Spacing="18">
+
+            <Label
+                Text="Student Profile"
+                Style="{StaticResource HeadingStyle}"
+                HorizontalOptions="Center" />
+
+            <Border
+                BackgroundColor="{DynamicResource CardBackground}"
+                Stroke="{DynamicResource BorderColor}"
+                StrokeThickness="1"
+                Padding="20"
+                StrokeShape="RoundRectangle 18">
+
+                <VerticalStackLayout Spacing="16">
+
+                    <Label
+                        Text="Registration Details"
+                        FontSize="20"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource PrimaryColor}"
+                        HorizontalOptions="Center" />
+
+                    <Label
+                        Text="Full Name"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource MutedTextColor}" />
+
+                    <Label
+                        x:Name="ProfileName"
+                        FontSize="17"
+                        TextColor="{DynamicResource TextColor}" />
+
+                    <BoxView HeightRequest="1"
+                             Color="{DynamicResource BorderColor}" />
+
+                    <Label
+                        Text="Email Address"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource MutedTextColor}" />
+
+                    <Label
+                        x:Name="ProfileEmail"
+                        TextColor="{DynamicResource TextColor}" />
+
+                    <BoxView HeightRequest="1"
+                             Color="{DynamicResource BorderColor}" />
+
+                    <Label
+                        Text="Phone Number"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource MutedTextColor}" />
+
+                    <Label
+                        x:Name="ProfilePhone"
+                        TextColor="{DynamicResource TextColor}" />
+
+                    <BoxView HeightRequest="1"
+                             Color="{DynamicResource BorderColor}" />
+
+                    <Label
+                        Text="Gender"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource MutedTextColor}" />
+
+                    <Label
+                        x:Name="ProfileGender"
+                        TextColor="{DynamicResource TextColor}" />
+
+                    <BoxView HeightRequest="1"
+                             Color="{DynamicResource BorderColor}" />
+
+                    <Label
+                        Text="Course"
+                        FontAttributes="Bold"
+                        TextColor="{DynamicResource MutedTextColor}" />
+
+                    <Label
+                        x:Name="ProfileCourse"
+                        TextColor="{DynamicResource TextColor}" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Button
+                x:Name="ThemeButton"
+                Text="Switch to Dark Theme"
+                Style="{StaticResource PrimaryButtonStyle}"
+                Clicked="OnThemeClicked" />
+
+            <Button
+                Text="Back to Registration"
+                Style="{StaticResource SecondaryButtonStyle}"
+                Clicked="OnBackClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

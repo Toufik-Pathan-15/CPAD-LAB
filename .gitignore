@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+.expo/
+**/.expo/
+.vs/
+**/.vs/
+bin/
+**/bin/
+obj/
+**/obj/
+dist/
+build/
+*.log
