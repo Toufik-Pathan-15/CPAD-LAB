@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="StudentConnectMAUI.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:components="clr-namespace:StudentConnectMAUI.Components"
+    Title="Student Connect"
+    BackgroundColor="#F5F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="18" Spacing="15">
+
+            <!-- Header -->
+
+            <Border
+                BackgroundColor="#2563EB"
+                Padding="20"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 16">
+
+                <VerticalStackLayout Spacing="7">
+
+                    <Label
+                        Text="Welcome to Student Connect"
+                        FontSize="22"
+                        FontAttributes="Bold"
+                        TextColor="White" />
+
+                    <Label
+                        Text="Data Communication Between Multiple Screens"
+                        FontSize="13"
+                        TextColor="#DBEAFE" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- Student Details -->
+
+            <Border
+                BackgroundColor="White"
+                Padding="18"
+                Stroke="#E2E8F0"
+                StrokeShape="RoundRectangle 14">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label
+                        Text="Student Details"
+                        FontSize="19"
+                        FontAttributes="Bold"
+                        TextColor="#172033" />
+
+                    <Label Text="Student Name"
+                           TextColor="#334155" />
+
+                    <Entry
+                        x:Name="NameEntry"
+                        Placeholder="Enter student name"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172033" />
+
+                    <Label Text="Roll Number"
+                           TextColor="#334155" />
+
+                    <Entry
+                        x:Name="RollEntry"
+                        Placeholder="Enter roll number"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172033" />
+
+                    <Label Text="Department"
+                           TextColor="#334155" />
+
+                    <Entry
+                        x:Name="DepartmentEntry"
+                        Placeholder="Enter department"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172033" />
+
+                    <Button
+                        Text="View Student Profile →"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="50"
+                        Clicked="OnViewProfileClicked" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- Task 1 -->
+
+            <Label
+                Text="Task 1: Parent to Child"
+                FontSize="18"
+                FontAttributes="Bold"
+                TextColor="#172033" />
+
+            <components:StudentCard
+                x:Name="StudentInformationCard"
+                StudentName="Not provided"
+                RollNumber="Not provided"
+                Department="Not provided" />
+
+            <!-- Task 2 -->
+
+            <Label
+                Text="Task 2: Child to Parent"
+                FontSize="18"
+                FontAttributes="Bold"
+                TextColor="#172033" />
+
+            <components:CommunicationCard
+                x:Name="CommunicationComponent"
+                MessageSent="OnMessageReceived" />
+
+            <Border
+                x:Name="MessageContainer"
+                IsVisible="False"
+                BackgroundColor="#DCFCE7"
+                Padding="15"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 10">
+
+                <VerticalStackLayout Spacing="7">
+
+                    <Label
+                        Text="Message Received by Parent"
+                        FontAttributes="Bold"
+                        TextColor="#166534" />
+
+                    <Label
+                        x:Name="ReceivedMessageLabel"
+                        TextColor="#166534" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <!-- Task 4 -->
+
+            <Border
+                BackgroundColor="White"
+                Padding="18"
+                Stroke="#E2E8F0"
+                StrokeShape="RoundRectangle 14">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label
+                        Text="Task 4: Feedback Application"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="#172033" />
+
+                    <Label
+                        Text="Share your experience and submit your feedback."
+                        FontSize="14"
+                        TextColor="#64748B" />
+
+                    <Button
+                        Text="Open Feedback Screen →"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="50"
+                        Clicked="OnFeedbackClicked" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

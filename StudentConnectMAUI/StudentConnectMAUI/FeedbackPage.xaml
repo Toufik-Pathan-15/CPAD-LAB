@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    x:Class="StudentConnectMAUI.FeedbackPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Student Feedback"
+    BackgroundColor="#F5F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="18" Spacing="16">
+
+            <Border
+                BackgroundColor="#2563EB"
+                Padding="22"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 15">
+
+                <VerticalStackLayout Spacing="8">
+
+                    <Label
+                        Text="Student Feedback"
+                        FontSize="23"
+                        FontAttributes="Bold"
+                        TextColor="White" />
+
+                    <Label
+                        Text="We value your suggestions and opinions."
+                        FontSize="14"
+                        TextColor="#DBEAFE" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Border
+                x:Name="ConfirmationContainer"
+                IsVisible="False"
+                BackgroundColor="#DCFCE7"
+                Padding="15"
+                StrokeThickness="0"
+                StrokeShape="RoundRectangle 10">
+
+                <Label
+                    x:Name="ConfirmationLabel"
+                    TextColor="#166534"
+                    FontAttributes="Bold" />
+
+            </Border>
+
+            <Border
+                BackgroundColor="White"
+                Padding="18"
+                Stroke="#E2E8F0"
+                StrokeShape="RoundRectangle 14">
+
+                <VerticalStackLayout Spacing="12">
+
+                    <Label
+                        Text="Share Your Feedback"
+                        FontSize="19"
+                        FontAttributes="Bold"
+                        TextColor="#2563EB" />
+
+                    <Label
+                        Text="Student Name"
+                        TextColor="#334155" />
+
+                    <Entry
+                        x:Name="FeedbackNameEntry"
+                        Placeholder="Enter student name"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172033" />
+
+                    <Label
+                        Text="Your Feedback"
+                        TextColor="#334155" />
+
+                    <Editor
+                        x:Name="FeedbackEditor"
+                        Placeholder="Write your feedback here..."
+                        HeightRequest="120"
+                        BackgroundColor="#F8FAFC"
+                        TextColor="#172033"
+                        AutoSize="Disabled" />
+
+                    <Button
+                        Text="Submit Feedback"
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="50"
+                        Clicked="OnSubmitFeedbackClicked" />
+
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Label
+                Text="Student Connect • Feedback Application"
+                FontSize="12"
+                TextColor="#64748B"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
